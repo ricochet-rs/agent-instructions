@@ -483,9 +483,12 @@ Turn a labeled list into prose when the labels carry no information of their own
 > It blends OKRs, KPIs, and visual strategy tools like the Business Model Canvas and Balanced Scorecard.
 
 **Before (labeled list):**
-> - **User Experience:** The user experience has been significantly improved with a new interface.
-> - **Performance:** Performance has been enhanced through optimized algorithms.
-> - **Security:** Security has been strengthened with end-to-end encryption.
+
+```markdown
+- **User Experience:** The user experience has been significantly improved with a new interface.
+- **Performance:** Performance has been enhanced through optimized algorithms.
+- **Security:** Security has been strengthened with end-to-end encryption.
+```
 
 **After:**
 > The update adds a new interface, faster algorithms, and end-to-end encryption.
@@ -498,10 +501,16 @@ A heading written for effect ("The decision, on one screen") should name what th
 Use sentence case, remove the decoration and the rules, and let the title stand once.
 
 **Before:**
-> ## Strategic Negotiations And Global Partnerships
+
+```markdown
+## Strategic Negotiations And Global Partnerships
+```
 
 **After:**
-> ## Strategic negotiations and global partnerships
+
+```markdown
+## Strategic negotiations and global partnerships
+```
 
 **Before (emojis):**
 > 🚀 **Launch Phase:** The product launches in Q3
@@ -570,16 +579,22 @@ State what the source does not show, or cut the sentence.
 Remove the repeated sentence.
 
 **Before:**
-> ## Performance
->
-> Speed matters.
->
-> When users hit a slow page, they leave.
+
+```markdown
+## Performance
+
+Speed matters.
+
+When users hit a slow page, they leave.
+```
 
 **After:**
-> ## Performance
->
-> When users hit a slow page, they leave.
+
+```markdown
+## Performance
+
+When users hit a slow page, they leave.
+```
 
 ### §25 Writing about the document instead of its subject
 
