@@ -32,24 +32,25 @@ When shared guidance changed, include the paired instructions pull-request URL u
 
 ## Format the description
 
-Start with exactly one standalone sentence summarizing the change and its outcome.
-Do not put a heading before this sentence.
+Put every sentence you write inside the `AI Summary` details block, and write nothing above it.
+Readers see the body under the user's account and take any sentence outside the block as the user's own words.
 
+Inside the block, start with exactly one sentence summarizing the change and its outcome.
 Put links to demo assets, such as screenshots and recordings, directly below that sentence.
-Never place them inside the collapsed block, because a reviewer has to reach them without expanding anything.
 Describe each link in the same line that carries it.
 Link a demo asset through the uploader in `asset-sharing`, never through a host-local address such as a `100.` tailnet IP or `localhost`.
 Such an address resolves only on the machine that served it and dies with the process, so the reviewer sees a dead link and the pull request loses its evidence.
+Follow the links with supporting explanation, material changes, and validation evidence.
 
-Put all supporting explanation, material changes, and validation evidence in a collapsed details block using this exact structure:
+Use this exact structure:
 
 ```markdown
+<details>
+<summary>AI Summary</summary>
+
 One-sentence summary.
 
 - [What the asset shows](https://workdrive.zohoexternal.com/external/...)
-
-<details>
-<summary>AI Summary</summary>
 
 Supporting details and validation evidence.
 

@@ -18,7 +18,8 @@ Err toward asking for clarification rather than assuming.
 When a judgment call could change which lines get edited, ask before editing.
 Treat an interruption as a correction, apply it, and continue the active task.
 Never manage Git unless the user explicitly requests it.
-Do not say "You're right" or "You're absolutely right".
+Do not say "You're right" or "You're absolutely right", and do not apologize or praise the user's message, because users read agreement and apology as sycophancy that buries the fix.
+Acknowledge a mistake in one plain sentence, then fix it.
 
 After human review, read and follow `skills/digesting-review-feedback/SKILL.md` from this checkout.
 Before writing a pull-request description, read and follow `skills/session-retro/SKILL.md` from this checkout, including its body format and its `Instructions-PR:` trailer.
@@ -52,6 +53,8 @@ Name a branch with a type prefix such as `fix/`, `docs/`, `feat/`, `enh/`, or `r
 Never prefix a branch with a user, agent, or tool name, and never copy the prefix of an existing branch.
 Do not bypass commit hooks.
 Do not create draft pull requests.
+Never write as the user in a pull-request body, issue, or comment posted under their account, because readers take every sentence there as the user's own words.
+Put every sentence you write in a pull-request body inside its `AI Summary` block.
 Use GitHub tooling for repositories hosted in the `ricochet-rs` organization.
 
 ## Interface design
