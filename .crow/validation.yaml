@@ -10,7 +10,7 @@ labels:
 
 steps:
   - name: repository
-    image: reg.ricochet.rs/docker.io/library/alpine:3.24
+    image: reg.ricochet.rs/docker.io/library/alpine:3.25
     depends_on: []
     commands:
       - apk add -q --no-cache curl jq py3-yaml python3 ripgrep shellcheck
@@ -44,7 +44,7 @@ steps:
       - zizmor --pedantic templates/github-instructions.yaml
 
   - name: crow
-    image: codefloe.com/crowci/crow-cli:v7.3.0
+    image: codefloe.com/crowci/crow-cli:v7.4.0
     depends_on: []
     commands:
       - crow lint --strict .crow/
