@@ -58,7 +58,7 @@ Rewrite toward what the reader does and sees:
 ## Lead with the action
 
 - Put a runnable command or a click path in the first screen.
-- Open with one sentence saying what the reader gets.
+- Open by telling the reader what they can build and what it takes, such as "To do so, you will need to:" followed by the steps.
 - Move background below the action, or delete it.
 - Answer "what is this" and "why does it matter to me" before anything else.
 
@@ -81,7 +81,7 @@ Name the task or the thing, never the article about it.
 
 Order headings by how the reader moves, not by how the system is built.
 
-1. What the reader gets, in one sentence
+1. What the reader can build, and what it takes
 2. The command or the steps
 3. Options and variations
 4. What to do when it fails
@@ -97,7 +97,11 @@ Order headings by how the reader moves, not by how the system is built.
 
 ## Write like a person
 
-- Second person, present tense, active voice.
+- Write to the reader in the second person, and make the reader or their app the subject of most sentences.
+- Never narrate a system as a chain of "noun verbs noun" sentences, such as "Ricochet sends the viewer to the path," because reviewers read the pattern as machine-written.
+- Never open consecutive sentences with bare imperatives such as *Add*, *Build*, and *Put*.
+- Use *should*, *can*, and *will* where they add meaning: what the reader's app should do, what a route can do, and what happens after a step.
+- Join a condition to its result with *if*, *once*, or *so that* instead of splitting it into clipped sentences.
 - Short words beat long ones.
 - Say what happens, not what is designed to happen.
 - Give the number, the limit, or the default instead of calling something configurable.
@@ -111,10 +115,21 @@ Banned punctuation and phrasing:
 - "Simply", "just", "easily", "obviously", "of course"
 - Openers such as "In this guide", and closers that summarize what the reader read
 
+| Machine-written                                                                | Preferred                                                                                                                                |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Add sign-in and sign-out links to your app so viewers can sign in to ricochet. | As a developer, you can build a complete authentication workflow using the identity provider configured with ricochet.                   |
+| Put each URL behind a link or button in your app.                              | Your application should create a button for each link.                                                                                   |
+| Ricochet sends the viewer to the `next` path, and your app detects the user.   | After the sign-in flow completes, your users return to your application, and you can read the `X-Ricochet-User` header to identify them. |
+
+## Who does what
+
+- Check every sentence that says ricochet does something against the source or a running server.
+- Keep what ricochet does apart from what the reader's app must do, and never credit ricochet with work the app does.
+
 ## Stop
 
-- Write the page, then cut a third of it.
-- A sentence that survives only because it is true is still cut.
+- Cut a sentence that repeats the page or serves no reader goal.
+- Keep the words that connect one sentence to the next, because clipped prose reads as machine-written.
 - End on the last useful instruction.
 
 ## Before submitting
@@ -123,6 +138,7 @@ Banned punctuation and phrasing:
 - [ ] Title is 40 characters or fewer
 - [ ] The first screen contains the action
 - [ ] No package, table, flag, source path, or function name appears
+- [ ] Every claim that ricochet does something is verified, and none describes work the reader's app does
 - [ ] No em dash, no spaced hyphen used as a dash, and no semicolon
 - [ ] Every bullet earns its line
 - [ ] Release notes also follow the release-note rules in [global instructions](../../instructions/global.md)
