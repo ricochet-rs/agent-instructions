@@ -126,6 +126,11 @@ Banned punctuation and phrasing:
 - Check every sentence that says ricochet does something against the source or a running server.
 - Keep what ricochet does apart from what the reader's app must do, and never credit ricochet with work the app does.
 
+## Errors and warnings
+
+- State what went wrong, such as "No manifest.json in ./bundle", and never end an error with a question the reader cannot answer, such as "Is this a Posit bundle?".
+- Keep each warning to one sentence.
+
 ## Stop
 
 - Cut a sentence that repeats the page or serves no reader goal.

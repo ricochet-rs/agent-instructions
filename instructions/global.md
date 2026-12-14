@@ -83,6 +83,7 @@ Omit maintenance, CI, dependency update, and internal refactor entries unless th
 
 Names should carry the explanation in code.
 Use comments for information a name cannot express.
+Make a person or ricochet the subject of every sentence in a comment, never a thing such as a file, manifest, or command, because reviewers reject comments like "the manifest names the entrypoint".
 Before writing or editing a code comment, read and follow `skills/humanizer/SKILL.md` from this checkout.
 Use module-level documentation when it explains the purpose of a module.
 Keep method documentation to one concise line whenever possible.

@@ -9,6 +9,11 @@ Design how new types connect to the existing domain model before implementing th
 Extend the structure already responsible for the behavior instead of adding a parallel abstraction.
 Use enums rather than strings or integers for finite value sets so invalid states are unrepresentable.
 Use associated methods for behavior owned by a type.
+Implement `From` or `TryFrom` for a conversion from one type to another instead of a method such as `origin()` or `content_type()`, because reviewers reject a conversion hidden behind a method name.
+Return a callee's warnings with its result, such as `Result<(T, Vec<String>)>`, instead of passing it a `&mut Vec` to fill.
+Take a required argument instead of an `Option` that the function returns unchanged when it is `Some`, and handle `Some` at the call site.
+List every variant that shares a `match` arm instead of sending a catch-all `_` arm to one branch, so a new variant cannot fall into the wrong branch.
+Branch on a value in one `match` instead of an early `if` on that value followed by a `match`.
 Use free functions only for behavior that belongs to no type.
 Inline helpers used only once or twice, and do not count a unit test as a caller.
 Bind two values with two `let` statements instead of building a tuple only to destructure it.
