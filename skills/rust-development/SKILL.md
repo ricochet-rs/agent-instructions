@@ -11,6 +11,7 @@ Use enums rather than strings or integers for finite value sets so invalid state
 Use associated methods for behavior owned by a type.
 Use free functions only for behavior that belongs to no type.
 Inline helpers used only once or twice, and do not count a unit test as a caller.
+Do not add a field, parameter, or constructor that only a test sets, such as a shorter timeout or interval, because the production type then carries a setting nobody configures; keep the constant and test the logic beneath the wait instead.
 Bind two values with two `let` statements instead of building a tuple only to destructure it.
 Type a collection with a turbofish such as `collect::<Vec<_>>()` or leave it to inference, never with an annotation on the `let` binding.
 Do not use boolean parameters.
