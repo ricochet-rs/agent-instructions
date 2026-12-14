@@ -83,7 +83,7 @@ Omit maintenance, CI, dependency update, and internal refactor entries unless th
 
 Names should carry the explanation in code.
 Use comments for information a name cannot express.
-Give every sentence in a comment a person or ricochet as its subject, and never make an inanimate object the subject of an action verb such as "holds", "shows", or "passes", because an object cannot act.
+Never personify an inanimate object or use the middle voice in a comment, such as "the manifest holds the entrypoint" or "the bundle converts cleanly", because an object cannot act.
 Before writing or editing a code comment, read and follow `skills/humanizer/SKILL.md` from this checkout.
 Use module-level documentation when it explains the purpose of a module.
 Keep method documentation to one concise line whenever possible.
