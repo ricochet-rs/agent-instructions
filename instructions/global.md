@@ -66,6 +66,7 @@ Before reshaping a page or component whose layout is still open, read and follow
 Before writing documentation, release notes, UI labels, error messages, or any other text a user reads, read and follow `skills/user-facing-docs/SKILL.md` from this checkout.
 
 Write one sentence per line in Markdown and other prose files.
+Never personify an inanimate object or use the middle voice, such as "the manifest holds the entrypoint" or "the bundle converts cleanly", because an object cannot act.
 Do not hard-wrap sentences.
 Do not use em dashes in user-facing text.
 Write two sentences, or use a comma, colon, or parentheses.
