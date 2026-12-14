@@ -73,6 +73,15 @@ Write two sentences, or use a comma, colon, or parentheses.
 List the supported languages as R, Julia, and Python in prose, UI labels, menus, tabs, and tables, because every other order gets corrected in review.
 Put code-block comments on their own line above the command.
 
+Be brief and on point in all prose, including docs, website copy, READMEs, commit messages, and pull-request and issue descriptions.
+Write what the reader needs to act, and cut rationale, background, edge cases, and caveats they do not need.
+Extend an existing sentence, list, or table before adding a heading.
+Give every sentence a subject and a verb, as a person would say it.
+Do not open a sentence on a participle with the subject left out, such as "Built for teams that run their own servers.", and write "The service is built for teams that run their own servers." instead.
+Do not stack parallel clauses to sound complete, such as "for X, and for Y": name the one that matters, or write two plain sentences.
+Do not use dots as separators between items, such as a middle dot, a bullet, or a spaced period, in prose, UI, or generated documents, and use commas, a line break, or layout spacing instead.
+The README link row below is the one exception.
+
 For user-facing release notes, use section and area headings to classify changes.
 Write each item as one bullet containing one complete sentence that leads with the user-visible behavior or outcome in present tense.
 Open each item with the command, feature, or outcome it concerns, never with a subject every item shares such as "The CLI now includes", because a repeated opener buries what changed.

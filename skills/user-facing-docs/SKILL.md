@@ -114,6 +114,18 @@ Banned punctuation and phrasing:
 - "Seamlessly", "robust", "leverage", "unlock", "supercharge", "delve", "game-changer"
 - "Simply", "just", "easily", "obviously", "of course"
 - Openers such as "In this guide", and closers that summarize what the reader read
+- A teaser clause that builds suspense before a list, such as "Ricochet gives you three options, and one of them costs nothing:"
+
+Do not write slogans anywhere, including headings and website copy.
+Slogans are clipped fragment pairs and stock phrases like these:
+
+```text
+Six backends. One pipeline format.
+Not everything. Yet.
+Build. Test. Ship. On your own terms.
+```
+
+A heading can be vivid, but it states one concrete fact about the product as a full sentence, such as "Your apps keep their files across deployments".
 
 | Machine-written                                                                | Preferred                                                                                                                                |
 | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
