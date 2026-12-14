@@ -1,6 +1,6 @@
 ---
 name: pr-review
-description: Use when reviewing a PR or addressing its review comments, including "run just pr-review N", a pasted Greptile finding, or "give me your take on this PR". Judges whether the code is efficient and concise and fixes the root of the problem instead of duct-taping it.
+description: Use when reviewing a PR or addressing its review comments, including "review PR N", a pasted Greptile finding, or "give me your take on this PR". Judges whether the code is efficient and concise and fixes the root of the problem instead of duct-taping it.
 ---
 
 # PR review
@@ -13,7 +13,7 @@ We have complete control of the codebase, so PRs should not duct tape solutions 
 
 ## Start
 
-- Run `just pr-review <N>` to read the review comments.
+- Run `gh pr-review review view -R ricochet-rs/<repo> --pr <N> | jq` to read the review comments.
 - Questions are questions.
   They are NOT instructions: answer them and wait.
 - Lead with the goal and why, then the code.
