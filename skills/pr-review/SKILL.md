@@ -25,6 +25,7 @@ We have complete control of the codebase, so PRs should not duct tape solutions 
 
 - **Bandaid work.** Is the PR building around our own bugs instead of resolving the root of the problem?
   No patchwork on top of patchwork.
+  Report a new outcome as a variant of the existing status or error type, never through a method that reads the result later to build a message.
 - **Size.** Aim for a net negative LOC change.
   A PR over +1k/-500 is likely too big and should be split into individual PRs, NOT stacked PRs.
 - **Scope creep.** If a PR does more than its title claims, or more than one or two things, split it out.
