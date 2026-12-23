@@ -54,7 +54,7 @@ Never prefix a branch with a user, agent, or tool name, and never copy the prefi
 Do not bypass commit hooks.
 Do not create draft pull requests.
 Never write as the user in a pull-request body, issue, or comment posted under their account, because readers take every sentence there as the user's own words.
-Put every sentence you write in a pull-request body inside its `AI Summary` block.
+Open every pull-request body with its goal, its motivation, and its issue and pull-request references, and put only supporting detail inside the `AI Summary` block.
 Use GitHub tooling for repositories hosted in the `ricochet-rs` organization.
 
 ## Interface design

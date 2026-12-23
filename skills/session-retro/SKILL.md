@@ -32,32 +32,46 @@ When shared guidance changed, include the paired instructions pull-request URL u
 
 ## Format the description
 
-Put every sentence you write inside the `AI Summary` details block, and write nothing above it.
-Readers see the body under the user's account and take any sentence outside the block as the user's own words.
-
-Inside the block, start with exactly one sentence summarizing the change and its outcome.
-Put links to demo assets, such as screenshots and recordings, directly below that sentence.
-Describe each link in the same line that carries it.
-Link a demo asset through the uploader in `asset-sharing`, never through a host-local address such as a `100.` tailnet IP or `localhost`.
-Such an address resolves only on the machine that served it and dies with the process, so the reviewer sees a dead link and the pull request loses its evidence.
-Follow the links with supporting explanation, material changes, and validation evidence.
-
 Use this exact structure:
 
 ```markdown
-<details>
-<summary>AI Summary</summary>
+### Goal
 
-One-sentence summary.
+What is different once this merges.
+
+### Why
+
+The problem that made the change necessary, and who runs into it.
+
+Closes #123
+Docs-PR: https://github.com/ricochet-rs/docs/pull/<number>
 
 - [What the asset shows](https://workdrive.zohoexternal.com/external/...)
 
-Supporting details and validation evidence.
+<details>
+<summary>AI Summary</summary>
+
+- Material changes a reviewer cannot see from the diff alone.
+
+Validation: what ran, the result, and what did not run.
 
 </details>
 ```
 
-Add the `Instructions-PR:` trailer below the details block only when a paired instructions pull request exists.
-Keep workflow trailers outside the details block, each on its own line.
-Put the issue link, such as `Closes #123`, below the details block and never inside it, because a reviewer does not see an issue referenced inside the collapsed block and cannot tell what the change addresses.
+Write `Goal` as one sentence about the outcome for a user, operator, or developer, not about the files or functions that changed.
+Write `Why` as one or two sentences that name the concrete problem, and never restate the goal as its own reason.
+Ask the user for the motivation when the session, issue, and diff do not show it, because an invented reason misleads the reviewer.
+Write both in the third person without "I" or "we", because readers take a first-person sentence as the user's own words.
+
+Put every reference to an issue or pull request that the change closes, continues, reverts, or depends on below `Why`, one per line, and never only inside the details block, because a reviewer does not see it there.
+Put workflow trailers such as `Docs-PR:`, `Instructions-PR:`, and `Origin-PR:`, and any checkbox the repository template requires, in the same place.
+Add the `Instructions-PR:` trailer only when a paired instructions pull request exists.
+
+Put links to demo assets, such as screenshots and recordings, directly above the details block and never inside it.
+Describe each link in the same line that carries it.
+Link a demo asset through the uploader in `asset-sharing`, never through a host-local address such as a `100.` tailnet IP or `localhost`.
+Such an address resolves only on the machine that served it and dies with the process, so the reviewer sees a dead link and the pull request loses its evidence.
+
+Put material changes, supporting explanation, and validation evidence inside the details block, and do not repeat the goal or the motivation there.
+Omit any part of the structure that has no content, except `Goal` and `Why`.
 When handing a description to a person instead of writing it directly, provide the raw Markdown in a fenced block so it can be pasted unchanged.
