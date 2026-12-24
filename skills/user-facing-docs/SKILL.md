@@ -99,6 +99,7 @@ Order headings by how the reader moves, not by how the system is built.
 
 - Write to the reader in the second person, and make the reader or their app the subject of most sentences.
 - Never narrate a system as a chain of "noun verbs noun" sentences, such as "Ricochet sends the viewer to the path," because reviewers read the pattern as machine-written.
+- Never stack a "that" clause and a trailing "they can" or "you can" clause on one noun, such as "Create API keys that call the apps and APIs they can access", because the action ends up assigned to an object: name what the reader does, such as "Call deployed apps and APIs".
 - Never open consecutive sentences with bare imperatives such as *Add*, *Build*, and *Put*.
 - Use *should*, *can*, and *will* where they add meaning: what the reader's app should do, what a route can do, and what happens after a step.
 - Join a condition to its result with *if*, *once*, or *so that* instead of splitting it into clipped sentences.
