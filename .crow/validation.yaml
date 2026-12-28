@@ -44,7 +44,7 @@ steps:
       - zizmor --pedantic templates/github-instructions.yaml
 
   - name: crow
-    image: codefloe.com/crowci/crow-cli:v7.6.0
+    image: codefloe.com/crowci/crow-cli:v8.1.0
     depends_on: []
     commands:
       - crow lint --strict .crow/
