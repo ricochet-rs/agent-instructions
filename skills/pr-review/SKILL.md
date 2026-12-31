@@ -26,13 +26,13 @@ We have complete control of the codebase, so PRs should not duct tape solutions 
 - **Bandaid work.** Is the PR building around our own bugs instead of resolving the root of the problem?
   No patchwork on top of patchwork.
   Look for the id, struct, query, or code path we already have, and extend it instead of adding another one.
-  Delete every repair, fallback, and method that nobody needs after the fix.
+  Delete the repairs, fallbacks, and methods that the fix makes unreachable, but propose removing an output, log, or storage path separately.
   Report a new outcome as a variant of the existing status or error type, never through a method that reads the result later to build a message.
-- **Size.** Aim for a net negative LOC change, not counting tests.
+- **Size.** Aim for a net negative LOC change in a fix or refactor, not counting tests.
   A PR over +1k/-500 is likely too big and should be split into individual PRs, NOT stacked PRs.
 - **Scope creep.** If a PR does more than its title claims, or more than one or two things, split it out.
   A file with no reason to be in the PR becomes an issue, not a fix here.
-  Cut the handling of a race or edge case unless you can describe how a user reaches it.
+  Handle a race or edge case only when you can write the steps that trigger it, including a redeploy, a restart, or a second replica, and put those steps in the PR body.
   Cut a `CLAUDE.md` rule that you can learn from the code, because the next agent treats it as law.
 - **Unnecessary types.** Structs or enums that are conceptual duplicates get merged into one.
   A `bool` that names a state is an enum (`Leader`/`Follower`).
@@ -45,7 +45,7 @@ We have complete control of the codebase, so PRs should not duct tape solutions 
   A free function that takes a single argument to a type is a method on it.
   A method that delegates to yet another method is a smell.
 - **Efficiency.** No polling every few seconds when a channel or SSE stream already broadcasts changes; one central poller updates all watchers.
-  Merge queries that read the same rows, and never repeat a fetch on every page load.
+  Merge queries that read the same rows, and never fetch the same data twice in one page load.
   Never read an entire stream just to restream it out.
 - **Branching.** DB-backend branching is fine.
   Runtime engine branching (k8s vs everything else) is not: the more branching logic, the more fragile the product.
