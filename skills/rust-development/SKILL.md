@@ -16,11 +16,13 @@ Bind two values with two `let` statements instead of building a tuple only to de
 Type a collection with a turbofish such as `collect::<Vec<_>>()` or leave it to inference, never with an annotation on the `let` binding.
 Do not use boolean parameters.
 Do not use trait objects such as `Arc<dyn Trait>` or `Box<dyn Trait>`.
+Do not write a helper or extension trait to add methods to a type from another crate; read its fields where you need them.
 Do not use `serde_json::Value` as a field type.
 Model the data instead.
 Do not pass a receiver data it already owns.
 Use UTC timestamps.
 Use `jiff::Timestamp::now()` instead of local or zoned current time.
+Never take `now` as an argument, not even for a test: call `Timestamp::now()` inside the function, and backdate the stored timestamp in the test.
 Use timestamp serialization features instead of manual string formatting.
 Name functions for their actions, not their return values.
 Do not use `maybe_*` or `should_*` names.

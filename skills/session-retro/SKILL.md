@@ -12,7 +12,7 @@ Review the session, final diff, failed attempts, corrections, and validation res
 Keep a lesson only when all of these are true:
 
 1. A future session could encounter the same situation.
-2. The correct behavior was not already obvious from repository instructions or tooling.
+2. The correct behavior was not already obvious from the code, repository instructions, or tooling.
 3. The lesson can be expressed as a present-tense rule rather than session history.
 
 Do not turn implementation details, one-off failures, or the PR summary into instructions.

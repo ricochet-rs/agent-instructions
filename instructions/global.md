@@ -21,11 +21,13 @@ Never manage Git unless the user explicitly requests it.
 Do not say "You're right" or "You're absolutely right", and do not apologize or praise the user's message, because users read agreement and apology as sycophancy that buries the fix.
 Acknowledge a mistake in one plain sentence, then fix it.
 
+Before pushing code, check your own diff against the "Sniff out" list in `skills/pr-review/SKILL.md` from this checkout, and fix what you find.
 After human review, read and follow `skills/digesting-review-feedback/SKILL.md` from this checkout.
 Before writing a pull-request description, read and follow `skills/session-retro/SKILL.md` from this checkout, including its body format and its `Instructions-PR:` trailer.
 
 ## Design
 
+Before writing a fix, state the root cause and the existing type, column, query, or code path that should carry it, and explain why if you add a new one.
 Extend the existing implementation instead of adding a parallel structure that performs the same job.
 Keep an existing output, log, or storage path that a change makes look redundant, and propose its removal separately: the product not reading a store back does not mean no operator does.
 Connect new types to the existing domain model.

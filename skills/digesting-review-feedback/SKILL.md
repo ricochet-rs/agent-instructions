@@ -20,6 +20,7 @@ Separate requested implementation changes from durable guidance.
 
 Identify lessons that would prevent a future session from repeating the same mistake.
 Write only rules that generalize beyond the reviewed diff.
+Record a rule only when the code cannot show it and an agent would otherwise repeat the mistake.
 Put organization-wide rules and reusable workflow changes in `ricochet-rs/agent-instructions`.
 Keep only repository architecture, commands, exceptions, and component facts in the effective repository.
 Update an existing rule instead of adding a near-duplicate.
